@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Favicons (copy from your original) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+    <link rel="manifest" href="/assets/favicons/site.webmanifest">
+    <link rel="mask-icon" href="/assets/favicons/safari-pinned-tab.svg?v=M44lzPylqQ" color="#ffffff">
+    <link rel="shortcut icon" href="/assets/favicons/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/assets/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+
+    <meta name="description" content="ROIClear buys and improves multifamily investment properties. Our investors enjoy capital preservation, tax advantages, and strong ROI.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ROIClear.com - STAGING</title>
+
+    <style>
+        * { box-sizing: border-box; font-family: "Roboto", Helvetica, sans-serif; margin: 0; padding: 0; }
+        html, body { height: 100%; scroll-behavior: smooth; }
+
+        /* STAGING BANNER */
+        .staging-banner {
+            background: #d32f2f;
+            color: white;
+            text-align: center;
+            padding: 8px 0;
+            font-weight: bold;
+            font-size: 1.1em;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .staging-banner a {
+            color: #fff9c4;
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            overflow: hidden;
+        }
+        .hero video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            object-fit: cover;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 2;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 900px;
+            padding: 0 20px;
+        }
+        .hero img.logo { max-width: 80%; height: auto; margin-bottom: 20px; }
+        .hero h1 { font-size: 2.8em; margin-bottom: 15px; }
+        .hero p { font-size: 1.4em; margin-bottom: 30px; }
+        .hero a.cta {
+            display: inline-block;
+            background: #000075;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 1.2em;
+        }
+
+        center { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+        h1, h2 { color: #000; text-align: center; }
+        p { color: #000; text-align: center; font-size: 1.3em; line-height: 1.4; }
+        iframe { max-width: 100%; }
+        .copy-right {
+            background: #000; color: #fff; display: flex; align-items: center;
+            font-size: 16px; padding: 20px 40px; flex-wrap: wrap;
+        }
+        .copy-right span { flex: 1; }
+        .copy-right span:nth-of-type(2) { text-align: right; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2em; }
+            .hero p { font-size: 1.1em; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- STAGING BANNER -->
+    <div class="staging-banner">
+        🚧 THIS IS A STAGING / TEST ENVIRONMENT — 
+        <a href="https://roiclear.com">Go to Live Production Site →</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <video id="hero-video" autoplay loop muted playsinline poster="images/hero-poster.jpg">
+            <source src="videos/hero-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content">
+            <img src="images/ROIClear_logo.png" class="logo" alt="ROIClear" />
+            <h1>ROIClear buys and improves<br>multifamily investment properties.</h1>
+            <p>We partner with investors who share our long-term vision.<br>
+               Our investors enjoy capital preservation, tax advantages, and strong ROI.</p>
+            <a href="https://roiclear.cashflowportal.com" class="cta">Apply for Investor Portal Access</a>
+        </div>
+    </section>
+
+    <!-- YOUR ORIGINAL CONTENT (static) - paste the rest of your body here -->
+    <center>
+        <!-- Copy everything from your original index.html starting after the first video iframe down to the footer -->
+        <!-- (Investor Portal, Celebrates Capitalism, Podcast iframe, Partnerships, Summary, Next Steps, etc.) -->
+
+        <p>
+            <a href="https://roiclear.cashflowportal.com"><img src="./assets/investor_portal.png" alt="ROIClear Investor Portal"></a>
+        </p>
+    </center>
+
+    <!-- Footer -->
+    <div class="copy-right">
+        <span>ROIClear © 2026, All Rights Reserved. <strong>(STAGING)</strong></span>
+        <span class="footer-links-wrapper">
+            Tech + Business Blog: <a style="color:white;" href="https://RayHightower.com">RayHightower.com</a><br>
+            <a style="color:white;" href="https://ROIClear.com">ROI Clear</a> is written without spaces: <a style="color:white;" href="https://ROIClear.com">ROIClear</a>
+        </span>
+    </div>
+
+    <script>
+        // Video optimization (same as before)
+        const video = document.getElementById('hero-video');
+        function optimizeVideo() {
+            const rect = video.getBoundingClientRect();
+            if (rect.bottom < 0 || rect.top > window.innerHeight) {
+                video.pause();
+            } else {
+                video.play();
+            }
+        }
+        window.addEventListener('scroll', optimizeVideo);
+        document.addEventListener('visibilitychange', optimizeVideo);
+    </script>
+</body>
+</html>
